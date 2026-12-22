@@ -1,0 +1,22 @@
+# /etc/sanoid/usb/sanoid.conf - retencja snapshotow NA DYSKU USB
+# Osobny katalog, bo sanoid.timer nie moze widziec poola, ktory zwykle jest odlaczony.
+
+[usbbackup/photos]
+  frequently = 0
+  hourly = 0
+  daily = 30
+  weekly = 0
+  monthly = 24
+  yearly = 5
+  autosnap = no
+  autoprune = yes
+
+[usbbackup/archive]
+  frequently = 0
+  hourly = 0
+  daily = 30
+  weekly = 0
+  monthly = 24
+  yearly = 5
+  autosnap = no
+  autoprune = yes

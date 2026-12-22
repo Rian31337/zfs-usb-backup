@@ -1,0 +1,5 @@
+# Po podlaczeniu dysku USB z poolem ZFS z /etc/usb-backup.conf -> odpal usb-backup@<pool>.service
+# @POOLS@ podstawia install.sh
+ACTION=="add", SUBSYSTEM=="block", ENV{DEVTYPE}=="partition", SUBSYSTEMS=="usb", \
+  ENV{ID_FS_TYPE}=="zfs_member", ENV{ID_FS_LABEL}=="@POOLS@", \
+  TAG+="systemd", ENV{SYSTEMD_WANTS}+="usb-backup@$env{ID_FS_LABEL}.service"

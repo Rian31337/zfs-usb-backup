@@ -1,0 +1,17 @@
+# /etc/sanoid/sanoid.conf - snapshoty na serwerze
+
+[tank/photos]
+  use_template = usbbackup
+
+[tank/archive]
+  use_template = usbbackup
+
+[template_usbbackup]
+  frequently = 0
+  hourly = 0
+  daily = 30
+  weekly = 0
+  monthly = 6
+  yearly = 0
+  autosnap = yes
+  autoprune = yes

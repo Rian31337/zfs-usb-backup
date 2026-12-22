@@ -1,0 +1,11 @@
+# /etc/usb-backup.conf (bash). Pool na dysku USB -> datasety do skopiowania.
+# tank/photos trafia do usbbackup/photos itd.
+POOL_DATASETS=(
+  [usbbackup]="tank/photos tank/archive"
+)
+
+KEYFILE="/root/.usbbackup.key"
+SCRUB_EVERY_DAYS=60
+
+# Opcjonalny webhook Home Assistant (dostaje JSON: title, message)
+HA_WEBHOOK_URL=""
